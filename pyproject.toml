@@ -59,11 +59,11 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/sci-figure/sci-figure-toolkit"
-Documentation = "https://sci-figure-toolkit.readthedocs.io"
-Repository = "https://github.com/sci-figure/sci-figure-toolkit"
-Issues = "https://github.com/sci-figure/sci-figure-toolkit/issues"
-Changelog = "https://github.com/sci-figure/sci-figure-toolkit/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/caizi333333/SCIFIG"
+Documentation = "https://github.com/caizi333333/SCIFIG/tree/main/docs"
+Repository = "https://github.com/caizi333333/SCIFIG"
+Issues = "https://github.com/caizi333333/SCIFIG/issues"
+Changelog = "https://github.com/caizi333333/SCIFIG/blob/main/CHANGELOG.md"
 
 [project.scripts]
 sci-figure-audit = "sci_figure_toolkit.cli:main"

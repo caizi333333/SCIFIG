@@ -26,7 +26,7 @@ Examples:
     sci-figure-audit --list-journals
 
 For more information, visit:
-    https://github.com/sci-figure/sci-figure-toolkit
+    https://github.com/caizi333333/SCIFIG
 '''
     )
 
